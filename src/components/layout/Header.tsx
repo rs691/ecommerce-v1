@@ -58,7 +58,7 @@ export function Header() {
           <SheetContent side="left" className="pr-0">
             <Link href="/" className="mr-6 flex items-center space-x-2" onClick={() => setIsOpen(false)}>
               <TreePine className="h-6 w-6 text-primary" />
-              <span className="font-bold font-headline">Woodlore AI</span>
+              <span className="font-bold font-headline">Stewart & Sons</span>
             </Link>
             <div className="my-4 h-px w-full bg-border" />
             <div className="flex flex-col space-y-4 pl-6">
