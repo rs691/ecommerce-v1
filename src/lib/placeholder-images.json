@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "A beautifully crafted wooden chair.",
+      "imageUrl": "https://images.unsplash.com/photo-1650476524564-f94dc9669067?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3b29kZW4lMjBjaGFpcnxlbnwwfHx8fDE3NjMwNjEyOTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wooden chair"
+    },
+    {
+      "id": "2",
+      "description": "An elegant wooden dining table.",
+      "imageUrl": "https://images.unsplash.com/photo-1495195129352-aeb325a55b65?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3b29kZW4lMjB0YWJsZXxlbnwwfHx8fDE3NjMxMTIwOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wooden table"
+    },
+    {
+      "id": "3",
+      "description": "A rustic wooden bookshelf.",
+      "imageUrl": "https://images.unsplash.com/photo-1725783521817-3f37e54390a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b29kZW4lMjBib29rc2hlbGZ8ZW58MHx8fHwxNzYzMTc4NTI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wooden bookshelf"
+    },
+    {
+      "id": "4",
+      "description": "A minimalist wooden desk.",
+      "imageUrl": "https://images.unsplash.com/photo-1693391399801-c20ffcb149c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3b29kZW4lMjBkZXNrfGVufDB8fHx8MTc2MzEzNDM4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wooden desk"
+    },
+    {
+      "id": "5",
+      "description": "A custom wooden cutting board.",
+      "imageUrl": "https://images.unsplash.com/photo-1587302108992-20648821725d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjdXR0aW5nJTIwYm9hcmR8ZW58MHx8fHwxNzYzMTMwMjg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cutting board"
+    },
+    {
+      "id": "6",
+      "description": "A hand-carved wooden bowl.",
+      "imageUrl": "https://images.unsplash.com/photo-1740993384303-2481620a0277?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3b29kZW4lMjBib3dsfGVufDB8fHx8MTc2MzE3ODUyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wooden bowl"
+    },
+    {
+      "id": "7",
+      "description": "A hero image of a woodworking workshop.",
+      "imageUrl": "https://images.unsplash.com/photo-1683115100702-af818681184d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3b29kd29ya2luZyUyMHdvcmtzaG9wfGVufDB8fHx8MTc2MzE3ODUyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woodworking workshop"
+    },
+    {
+      "id": "8",
+      "description": "An image for the custom inquiry page.",
+      "imageUrl": "https://images.unsplash.com/photo-1659930087003-2d64e33181f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b29kJTIwZGVzaWdufGVufDB8fHx8MTc2MzE3ODUyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wood design"
+    }
+  ]
 }

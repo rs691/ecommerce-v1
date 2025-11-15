@@ -1,0 +1,32 @@
+name: Deploy to Firebase App Hosting
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build_and_deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: 'Install an up-to-date version of Node.js'
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: 'package.json'
+
+      - name: 'Install dependencies'
+        run: npm ci
+
+      - name: 'Build the Next.js application'
+        run: npm run build
+
+      - name: 'Deploy to Firebase App Hosting'
+        uses: firebase/actions/setup-gcloud@v0
+        with:
+          project_id: ${{ secrets.FIREBASE_PROJECT_ID }}
+          service_account_key: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_KEY }}
+      
+      - run: gcloud apphosting:backends:deploy ${{ secrets.APP_HOSTING_BACKEND_ID }} --source=.
